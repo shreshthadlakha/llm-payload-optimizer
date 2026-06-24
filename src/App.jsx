@@ -437,7 +437,7 @@ export default function App() {
         <div style={{ display:'flex', alignItems:'center', gap:14 }}>
           <span style={{ fontWeight:600, fontSize:13 }}>Shreshth</span>   {/* ← your full name */}
           <div style={{ width:1, height:14, background:C.bdr }} />
-          <span style={{ color:C.muted, fontSize:13 }}>your@email.com</span>  {/* ← your email */}
+          <span style={{ color:C.muted, fontSize:13 }}>shreshthadlakha@gmail.com</span>  {/* ← your email */}
         </div>
         <span style={{ color:C.muted, fontSize:11, fontFamily:"'JetBrains Mono',monospace" }}>
           100% client-side · v1.0
